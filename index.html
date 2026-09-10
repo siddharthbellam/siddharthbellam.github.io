@@ -60,7 +60,7 @@
     [data-ticker-track] { animation: none !important; transform: none !important; }
     [data-ticker-track] > span:nth-child(2) { display: none; }
   }
-  @media (max-width: 900px) { [data-musicgrid] { grid-template-columns: 1fr !important; gap: 44px !important; } }
+  @media (max-width: 900px) { [data-musicgrid] { grid-template-columns: minmax(0,1fr) !important; gap: 44px !important; } }
 
   @media (prefers-reduced-motion: reduce) {
     [data-page] { animation: none !important; }
@@ -86,6 +86,12 @@
   @media (max-width: 900px) {
     [data-block]::before { clip-path: inset(0 0 0 0) !important; transition: none !important; }
     [data-stag] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+  html, body { max-width: 100%; overflow-x: hidden; }
+  @media (max-width: 900px) {
+    [data-musicgrid] > * { min-width: 0 !important; max-width: 100% !important; }
+    [data-musicgrid] img { max-width: 100% !important; }
+    [data-ticker] { max-width: 100% !important; }
   }
 </style>
 </helmet>
