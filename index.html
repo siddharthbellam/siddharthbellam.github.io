@@ -83,6 +83,10 @@
     [data-bookrow] [data-author] { text-align: left !important; }
     [data-edu-head] { flex-direction: column !important; align-items: flex-start !important; gap: 4px !important; }
   }
+  @media (max-width: 900px) {
+    [data-block]::before { clip-path: inset(0 0 0 0) !important; transition: none !important; }
+    [data-stag] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
 </style>
 </helmet>
 
@@ -220,7 +224,7 @@ musings</a>
     <div style="display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:#6f6960">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M7.2 9.1c3.4-.9 7.2-.5 10 1.1"></path><path d="M7.8 12.6c2.8-.7 5.9-.4 8.2 1"></path><path d="M8.5 15.9c2.2-.5 4.6-.3 6.4.8"></path></svg>Music</div>
     <h1 style="font-family:Newsreader,serif;font-weight:400;font-size:44px;line-height:1.08;letter-spacing:-.018em;margin:12px 0 0">My Current Hits</h1>
-    <p style="font-size:16.5px;line-height:1.78;color:#2a2823;max-width:56ch;margin:20px 0 0">I am an avid connoisseur of all genres of music. Here are the hits that have been in my Spotify rotation this month, with music spanning from indie and pop to Bollywood and whatever you call Avicii's brand of folk-inflected progressive house.</p>
+    <p style="font-size:16.5px;line-height:1.78;color:#2a2823;max-width:56ch;margin:20px 0 0">I am an avid connoisseur of all genres of music. Here are the hits that have been in my Spotify rotation this month, with music spanning from Indie and Pop to Bollywood and whatever you call Avicii's brand of folk-inflected progressive house.</p>
 
     <div data-musicgrid style="display:grid;grid-template-columns:minmax(0,55fr) minmax(0,45fr);gap:40px;align-items:start;margin-top:52px">
 
