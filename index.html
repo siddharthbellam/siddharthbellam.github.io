@@ -156,7 +156,7 @@ musings</a>
               <div data-stag style="transition-delay:460ms;font-family:Newsreader,serif;font-size:27px;line-height:1.2;letter-spacing:-.012em;margin-top:12px">{{ item.org }}</div>
               <div data-stag style="transition-delay:520ms;font-variant:small-caps;font-size:14px;letter-spacing:.09em;color:#4a463f;margin-top:6px">{{ item.role }}</div>
             </div>
-            <div data-stag style="transition-delay:700ms;flex:0 0 auto;display:flex;align-items:center;justify-content:flex-end;min-width:30px"><sc-if value="{{ item.isTsh }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><path d="M6.8 12.9 12 8.2l5.2 4.7v4.3H6.8z"></path><path d="m9.7 13 1.7 1.7 3.3-3.4" stroke-width="1.7"></path></svg></span></sc-if><sc-if value="{{ item.isBs }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.4 2.6 12.9 6.1 9.4 9.6 5.9 6.1z"></path><path d="M4.3 8.5 7.8 12 4.3 15.5.8 12z"></path><path d="M9.4 14.4 12.9 17.9 9.4 21.4 5.9 17.9z"></path></svg></span></sc-if><sc-if value="{{ item.isVm }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="12.4" letter-spacing="-0.4" transform="scale(0.84 1)" transform-origin="12 12" fill="currentColor">VMC</text></svg></span></sc-if></div>
+            <div data-stag style="transition-delay:700ms;flex:0 0 auto;display:flex;align-items:center;justify-content:flex-end;min-width:30px"><sc-if value="{{ item.isTsh }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><path d="M6.8 12.9 12 8.2l5.2 4.7v4.3H6.8z"></path><path d="m9.7 13 1.7 1.7 3.3-3.4" stroke-width="1.7"></path></svg></span></sc-if><sc-if value="{{ item.isBs }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.4 2.6 12.9 6.1 9.4 9.6 5.9 6.1z"></path><path d="M4.3 8.5 7.8 12 4.3 15.5.8 12z"></path><path d="M9.4 14.4 12.9 17.9 9.4 21.4 5.9 17.9z"></path></svg></span></sc-if><sc-if value="{{ item.isVm }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="12.4" letter-spacing="-0.4" transform="scale(0.84 1)" transform-origin="12 12" fill="currentColor">VMC</text></svg></span></sc-if><sc-if value="{{ item.isSu }}" hint-placeholder-val="{{ false }}"><span style="display:block;color:#8f887c"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="16.6" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="13.6" letter-spacing="-0.2" transform="scale(0.9 1)" transform-origin="12 12" fill="currentColor">SU</text></svg></span></sc-if></div>
           </div>
           <div data-stag style="transition-delay:580ms;display:flex;flex-direction:column;gap:12px;margin-top:18px">
             <sc-for list="{{ item.bullets }}" as="b" hint-placeholder-count="3">
@@ -515,39 +515,40 @@ musings</a>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;startPage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;home&quot;,&quot;options&quot;:[&quot;home&quot;,&quot;experience&quot;,&quot;music&quot;,&quot;books&quot;,&quot;snapshots&quot;,&quot;musings&quot;,&quot;post&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Behavior&quot;}}">
 const ROLES = [
-  { dates: "Jun 2026 – Present", org: "The Services Hub", initials: "TSH", isTsh: true, bullets: [
-    "Triaged 100+ user reports across invoicing, scheduling, and records, isolating the 30 defects behind the most frequent complaints.",
-    "Synthesized competitor research into design recommendations, launching the company website and product front end.",
-    "Authored the requirements and rollout sequence for automating manual scheduling, invoicing, and billing."
-  ], role: "Product & Operations Intern" },
+  { dates: "Sep 2026 – Dec 2026", org: "Stanford University Department of Economics", initials: "SU", isSu: true, bullets: [
+    "Launched the course's first weekly survey for 130 students and used ratings of teaching clarity and preparedness to revise shared lesson plans with the teaching team, helping raise student satisfaction by 40%.",
+    "Taught 50 students in two weekly sections, using graphs and Lagrange multipliers to solve constrained optimization problems."
+  ], role: "Teaching Assistant, Economic Analysis I" },
+  { dates: "Jun 2026 – Oct 2026", org: "The Services Hub", initials: "TSH", isTsh: true, bullets: [
+    "Built 20+ Tableau dashboards using SQL joins to compare actual costs against budget and show executives which changes in unit costs and operating expenses drove margin variances.",
+    "Interviewed business owners and built an AI scheduling agent that checked crew availability, job duration, and existing bookings, cutting manual assignment time from 30 to 5 seconds per appointment in simulated tests.",
+    "Audited accounts receivable and identified collection cycles of roughly 90 days against 30 to 60 day payment terms, prompting executives to raise prices and revise collection policies.",
+    "Automated weekly KPI reporting for finance with an AI agent that consolidated cost data from 5 spreadsheets.",
+    "Traced 100+ tickets to 30 defects and prioritized fixes by customer impact with product and engineering teams."
+  ], role: "Product and Operations Intern" },
   { dates: "Jan 2026 – Mar 2026", org: "Bregal Sagemount", initials: "BS", isBs: true, bullets: [
-    "Screened 500+ bootstrapped software companies in SourceScrub and Salesforce, narrowing to 100 diligence targets.",
-    "Researched acquisition economics, pricing, and retention across 100 vertical software companies, producing 6 investment memos.",
-    "Presented the top 3 targets alongside a founding partner, covering market size, growth drivers, and differentiation."
-  ], role: "Winter Private Equity Analyst" },
-  { dates: "Jun 2024 – Aug 2024", org: "Vulcan Materials Company", initials: "VM", isVm: true, bullets: [
-    "Diagnosed operations across 5 plants through site visits and 10+ staff interviews, isolating roughly $1 million in annual cost inefficiency.",
-    "Produced 10+ Environmental Product Declarations under a regulatory deadline, certifying a new Bay Area concrete mix design.",
-    "Briefed the President of Western Division Operations on findings and materials strategy."
-  ], role: "Western Division Business Operations Intern" },
-  { dates: "Jun 2023 – Aug 2023", org: "Vulcan Materials Company", initials: "VM", isVm: true, bullets: [
-    "Analyzed branch-level cost and logistics data across Dallas–Fort Worth Ready-Mix operations, identifying over $2 million in annual savings.",
-    "Benchmarked cementitious procurement across suppliers and branches, isolating the commitments driving avoidable cost.",
-    "Delivered the resulting sourcing strategy directly to Vulcan's Chief Operating Officer."
-  ], role: "Southwestern Division Business Operations Intern" }
+    "Sourced and screened 500+ bootstrapped B2B SaaS companies across TMT and e-commerce using SourceScrub and Salesforce, filtering by revenue scale, historical growth, and capital efficiency to build a 100-company target pipeline.",
+    "Assessed market size and unit economics for priority targets and benchmarked valuations against comparable companies and precedent transactions, synthesizing findings in 6 investment memos for senior review.",
+    "Pitched 3 investment targets to a founding partner, defending total addressable market estimates, competitive positioning, and fit with the firm's growth equity strategy.",
+    "Executed targeted cold email campaigns to founders and CEOs across the 100-company pipeline, managing follow-ups in Salesforce to arrange introductory calls with the deal team."
+  ], role: "Private Equity Program Fellow" }
 ];
 const ORGS = [
-  { dates: "Jan 2026 – Present", org: "Hindu Students Association", initials: "HSA", showInitials: true, role: "President", bullets: [
-    "Lead an 800+ member organization and a 6-person executive board, managing a $20,000 annual budget and programming for Stanford's South Asian community.",
-    "Coordinate vendors, performers, and partners for events drawing 3,000+ attendees."
-  ]},
-  { dates: "Jan 2026 – Present", org: "Charles R. Blyth Fund", initials: "BF", isBlyth: true, role: "Analyst", bullets: [
-    "Monitor weekly performance across a concentrated 15-position, $270,000 portfolio within Stanford's endowment.",
-    "Built comparable company analyses for 2 investment pitches across real estate and technology."
+  { dates: "Oct 2026 – Present", org: "Stanford Management Group", initials: "SMG", showInitials: true, role: "Consultant", bullets: [
+    "Analyzed Under Armour's 15% revenue decline since FY2023 alongside Piper Sandler consumer surveys to identify student athletes as a priority customer segment, recommending targeted marketing through collegiate football partnerships.",
+    "Selected as 1 of 25 consultants from 750+ applicants through case interviews and a public-company turnaround presentation."
   ]},
   { dates: "May 2026 – Present", org: "Stanford Economics Association", initials: "SEA", showInitials: true, role: "Director of Academic Programming", bullets: [
-    "Established a new academic programming function, launching review sessions across all six core economics courses that draw 75+ students each.",
-    "Recruit faculty, lecturers, and PhD teaching assistants as session leads, and partner on speaker programming drawing 80–150 attendees."
+    "Established the association's undergraduate academic opportunity, developing faculty-led review sessions across 6 core economics courses that drew an average of 75+ students per session.",
+    "Mobilized 7 economics professors to launch a faculty-undergraduate networking and speaker series, attracting 100+ students to its flagship event."
+  ]},
+  { dates: "Jan 2026 – Present", org: "Hindu Students Association", initials: "HSA", showInitials: true, role: "President", bullets: [
+    "Direct a six-member executive board and oversee strategic programming, campus partnerships, and a $20,000 annual budget for an 800-member student organization.",
+    "Negotiated a 30% reduction in headliner fees, saving $3,000, and coordinated vendors and campus partners to deliver Stanford's Diwali celebration within budget while increasing ticket sales roughly 30% to 3,000."
+  ]},
+  { dates: "Jan 2026 – Present", org: "Charles R. Blyth Fund", initials: "BF", isBlyth: true, role: "Analyst", bullets: [
+    "Conducted investment research on Robinhood and Coinbase within Stanford's ~$400K student-managed investment fund, evaluating competitive positioning, customer retention, monetization, and regulatory exposure.",
+    "Built five-year operating models across 3 sensitivity scenarios incorporating trading volume, fee compression, and subscription growth, presenting recommendations to the fund's investment committee."
   ]},
   { dates: "May 2026 – Present", org: "Lambda Phi Epsilon", initials: "ΛΦΕ", showInitials: true, role: "Vice President of Service", bullets: [
     "Organized the spring donor registry drive with the National Marrow Donor Program, adding 150 students to the national registry."
@@ -557,7 +558,7 @@ const SCHOOLS = [
   {
     school: "Stanford University",
     years: "2025 – 2029",
-    degree: "B.A. Economics and Computer Science",
+    degree: "B.A. Economics, minor in Computer Science",
     activitiesLabel: "Activities and societies",
     activities: "Stanford Economics Association, ASES (Affiliated Stanford Entrepreneurial Students), Charles R. Blyth Fund, Stanford Economic Review, Symphony Orchestra, Hindu Students Association, Lambda Phi Epsilon",
     awardsLabel: "Coursework",
